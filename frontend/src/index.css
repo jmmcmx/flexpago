@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --green:       #00c853;
+  --green-light: #69f0ae;
+  --green-dark:  #00963f;
+  --blue:        #2979ff;
+  --purple:      #7c4dff;
+  --bg:          #f0f4f8;
+  --card:        #ffffff;
+  --text:        #1a202c;
+  --text-sub:    #718096;
+  --border:      #e2e8f0;
+  --shadow:      0 4px 24px rgba(0,0,0,0.08);
+  --radius:      16px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+button { cursor: pointer; font-family: inherit; }
+input, textarea { font-family: inherit; }
